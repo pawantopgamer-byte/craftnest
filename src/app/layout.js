@@ -43,6 +43,9 @@ export const metadata = {
   verification: {
     google: "O76N1WIClHEPGO_uo_6N_sxppCNs36g5aIEZPdacDGA",
   },
+  other: {
+    "p:domain_verify": "361cbd3f319d29caa8732ebabaa24133",
+  },
 };
 
 export default function RootLayout({ children }) {
