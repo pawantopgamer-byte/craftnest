@@ -5,6 +5,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://craftnest.com/sitemap.xml",
+    sitemap: "https://craftnest-beta.vercel.app/sitemap.xml",
   };
 }

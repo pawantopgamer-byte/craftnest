@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://craftnest.com"),
+  metadataBase: new URL("https://craftnest-beta.vercel.app"),
   title: {
     default: "CraftNest | DIY Crafts & Home Decoration Ideas",
     template: "%s | CraftNest",

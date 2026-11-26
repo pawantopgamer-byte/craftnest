@@ -1,7 +1,7 @@
 
-export default function sitemap() {
-  const baseUrl = "https://craftnest.com";
+const baseUrl = "https://craftnest-beta.vercel.app";
 
+export default function sitemap() {
   return [
     {
       url: baseUrl,
