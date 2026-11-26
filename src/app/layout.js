@@ -40,6 +40,9 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "O76N1WIClHEPGO_uo_6N_sxppCNs36g5aIEZPdacDGA",
+  },
 };
 
 export default function RootLayout({ children }) {
