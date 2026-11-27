@@ -18,6 +18,9 @@ export default async function ShopPage() {
     .select("id, name, description, price")
     .eq("is_published", true)
     .order("created_at", { ascending: false });
+  if (error) {
+    console.error("CraftNest Shop Error:", error);
+  }
 
   return (
     <main className="min-h-screen bg-[#F5F0E6] px-5 py-14">
